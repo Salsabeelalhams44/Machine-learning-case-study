@@ -19,3 +19,6 @@ With the patient split, both models reached about 94% accuracy. But the SVM's ma
   
 # Notebooks
 ECG: Start with the preprocessing notebook, then open the split and resampling notebook, then the classification and explainability notebook.
+
+## My contribution
+I completed the classification of ECG beats using the holdout splitting method, including the data preprocessing, and wrote that part of the report.
